@@ -1,0 +1,9 @@
+*.out
+*.o
+a.out
+*.class
+.DS_Store
+.vscode/
+.idea/
+input.txt
+output.txt
