@@ -7,3 +7,5 @@ a.out
 .idea/
 input.txt
 output.txt
+*.bin
+.cph/

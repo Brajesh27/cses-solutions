@@ -6,7 +6,7 @@ My solutions to the [CSES Problem Set](https://cses.fi/problemset/), written whi
 
 | # | Section | Solved |
 |---|---|---|
-| 01 | Introductory Problems | 0 |
+| 01 | Introductory Problems | 3 |
 | 02 | Sorting and Searching | 0 |
 | 03 | Dynamic Programming | 0 |
 | 04 | Graph Algorithms | 0 |
